@@ -4,3 +4,5 @@
 **wasting time on reading, you can just relax and enjoy.**
 
 **what will your choice be?**
+
+**(update will be added along with a app development for our official Site)**
