@@ -40,4 +40,9 @@
 
 **will it cost to play certin games? ( when i add it on steam then Yes IT will)**
 
+## In Development:
+**app software for Kora Portle**
+
+**music function - display spotify,soundcloud etc**
+
 # ## 
